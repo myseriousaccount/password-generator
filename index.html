@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <main>
+            <h1>Passwords Generator</h1>
+            <p class="subtitle">Never use an insecure password again</p>
+            <form class="settings-form">
+                <div class="form-group">
+                    <label for="length">Password length</label>
+                    <input type="number" id="length" name="length" min="1">
+                </div>
+
+                <div class="form-group">
+                    <p class="group-title">Include:</p>
+                    <label class="checkbox-row" for="checkNumbers-el">
+                        <input type="checkbox" id="checkNumbers-el">
+                        <span>Numbers</span>
+                    </label>
+
+                    <label class="checkbox-row" for="checkSymbols-el">
+                        <input type="checkbox" id="checkSymbols-el">
+                            <span>Symbols</span>
+                    </label>
+                </div>
+            </form>
+            <button onclick="getPasswords()">Generate passwords</button>
+            <div class="passwords-container">
+                <p onclick="copyPassword("passone-el")" id="passone-el" class="password-text"></p>
+                <p onclick="copyPassword("passtwo-el")" id="passtwo-el" class="password-text"></p>
+            </div>
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
