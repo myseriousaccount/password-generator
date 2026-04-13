@@ -10,8 +10,24 @@ const symbols = [
     "-","+","=","{","[","}","]",",","|",":",";","<",">",".","?","/"
 ]
 
-let passoneEl = document.getElementById("passone-el")
-let passtwoEl = document.getElementById("passtwo-el")
+let passContainerEL = document.querySelector(".passwords-container")
+
+let passoneEl = document.createElement("p")
+passoneEl.setAttribute("id", "passone-el")
+passoneEl.classList.add("password-text")
+passoneEl.textContent = ""
+let passtwoEl = document.createElement("p")
+passtwoEl.setAttribute("id", "passtwo-el")
+passtwoEl.classList.add("password-text")
+passtwoEl.textContent = ""
+
+passoneEl.addEventListener("click", function () {
+    copyPassword("passone-el")
+})
+passtwoEl.addEventListener("click", function () {
+    copyPassword("passtwo-el")
+})
+
 let checkNumbersEl = document.getElementById("checkNumbers-el")
 let checkSymbolsEl = document.getElementById("checkSymbols-el")
 
@@ -43,10 +59,19 @@ function generatePassword() {
 function getPasswords() {
     passoneEl.textContent = generatePassword()
     passtwoEl.textContent = generatePassword()
+    passContainerEL.textContent = ""
+    passContainerEL.style="display: flex; gap: 24px; background-color: transparent; align-items: center; font-size: 18px; color:whitesmoke; padding: 12px 0 12px 0;"
+    passContainerEL.appendChild(passoneEl)
+    passContainerEL.appendChild(passtwoEl)
 }
 
 function copyPassword(elementId) {
     let element = document.getElementById(elementId)
     let text = element.textContent
     navigator.clipboard.writeText(text)
+
+    element.textContent = "Copied!"
+    setTimeout(function () {
+        element.textContent = text
+    }, 1000)
 }

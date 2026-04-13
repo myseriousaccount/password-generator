@@ -1,6 +1,10 @@
 <html>
     <head>
         <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu+Sans+Mono:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+        <title>Password Generator</title>
     </head>
     <body>
         <main>
@@ -13,7 +17,6 @@
                 </div>
 
                 <div class="form-group">
-                    <p class="group-title">Include:</p>
                     <label class="checkbox-row" for="checkNumbers-el">
                         <input type="checkbox" id="checkNumbers-el">
                         <span>Numbers</span>
@@ -27,8 +30,7 @@
             </form>
             <button onclick="getPasswords()">Generate passwords</button>
             <div class="passwords-container">
-                <p onclick="copyPassword("passone-el")" id="passone-el" class="password-text"></p>
-                <p onclick="copyPassword("passtwo-el")" id="passtwo-el" class="password-text"></p>
+                Click on generate button
             </div>
         </main>
         <script src="index.js"></script>

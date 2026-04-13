@@ -1,8 +1,134 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
+    font-family: "Ubuntu Sans Mono", monospace;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
     margin: 0;
+    background-image: url("background-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: whitesmoke;
+
+}
+
+h1 {
+    font-size: 48px;
+    margin: 0 0 12px 0;
+}
+.subtitle {
+    font-size: 20px;
+    margin: 0 0 32px 0;
+    font-family: "Inter", sans-serif;
+    font-weight: lighter;
+
+
+}
+
+main {
+    background: rgba(255, 255, 255, 0);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15.8px);
+    -webkit-backdrop-filter: blur(15.8px);
+    padding: 50px;
 }
 
 .passwords-container {
+    width: 100%;
+    border-radius: 8px;
+    background-color: #6A4A72;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    margin-top: 8px;
+    padding: 12px;
+}
+
+.password-text {
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    background-color: #6A4A72;
+    margin: 0;
+}
+
+button {
+    font-family: "Inter", sans-serif;
+    background-color: #5D1C6A;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    width: 100%;
+    color: whitesmoke;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    cursor: pointer;
+    accent-color: #6A4A72;
+}
+
+.checkbox-row {
     display: flex;
-    gap: 24px;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-group{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+input  {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100px;
+    border: none;
+    padding: 4px 12px;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+    color: whitesmoke;
+    background-color:#6A4A72;
+    border-radius: 8px;
+    outline: none;
+
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input:focus {
+    background-color: #6A4A72;
+}
+
+label {
+    display: block;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: whitesmoke;
 }
